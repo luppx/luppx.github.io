@@ -1,3 +1,13 @@
+- title: "InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence"
+  authors: >-
+    InfiX AI
+  venue: "Technical Report"
+  links:
+    Blog: https://infix.io/news/infix-v1-launch
+    Technical Report: https://arxiv.org/abs/2611.41324
+    Model: https://huggingface.co/InfiX-ai/InfiX-V1-preview
+    Hugging Face: https://huggingface.co/collections/InfiX-ai/infix-v1
+
 - title: "Routing Drift Alone Does Not Diagnose Failure in Merged MoE LLMs"
   authors: >-
     Yuanyi Wang, Yanggan Gu, **Su Lu**, Guanghao Zhu, Pengkai Wang, Yifan Yang, Congkai Xie,

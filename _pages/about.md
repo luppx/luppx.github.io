@@ -13,6 +13,11 @@ I am a PhD student in the Department of Computing at [The Hong Kong Polytechnic 
 
 My current research focuses on LLM post-training in STEM domains and LLM agents, with an emphasis on improving reasoning and problem-solving capabilities.
 
+<span class="anchor" id="news"></span>
+
+## 🔥 News
+* 2026.12: We released **[InfiX-V1](https://huggingface.co/InfiX-ai/InfiX-V1-preview)**, a 209B-A14B MoE foundation model trained from scratch. I was responsible for its STEM post-training.
+
 <span class="anchor" id="publications"></span>
 
 ## 📝 Publications
