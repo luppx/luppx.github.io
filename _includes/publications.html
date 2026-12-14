@@ -1,4 +1,3 @@
-{% assign publication_link_types = "paper,code,project" | split: "," %}
 <div class="publication-list">
   {% for publication in site.data.publications %}
     <article class="publication">
@@ -9,10 +8,15 @@
       {% endif %}
       {% if publication.links %}
         <div class="publication__links">
-          {% for link_type in publication_link_types %}
-            {% assign url = publication.links[link_type] %}
+          {% for link in publication.links %}
+            {% assign url = link[1] %}
             {% if url and url != empty %}
-              <a class="publication__link" href="{{ url | escape }}" aria-label="{{ link_type | capitalize }} for {{ publication.title | escape }}">{{ link_type | capitalize }}</a>
+              {% assign label = link[0] %}
+              {% case label %}
+                {% when "paper", "code", "project" %}
+                  {% assign label = label | capitalize %}
+              {% endcase %}
+              <a class="publication__link" href="{{ url | escape }}" aria-label="{{ label | escape }} for {{ publication.title | escape }}">{{ label | escape }}</a>
             {% endif %}
           {% endfor %}
         </div>
